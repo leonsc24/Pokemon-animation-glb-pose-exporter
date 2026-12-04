@@ -3,7 +3,23 @@
 **Turn embedded game animations into static 3D meshes for digital sculpting, custom poses, dioramas, and 3D printing workflows.**
 
 ![Three.js](https://img.shields.io/badge/Three.js-r180-049EF4) ![GLB](https://img.shields.io/badge/Input-GLB-blue) ![Export](https://img.shields.io/badge/Export-OBJ%20%7C%20GLB-green) ![Platform](https://img.shields.io/badge/Platform-Web%20%7C%20Mobile-orange) ![Processing](https://img.shields.io/badge/Processing-Client--side-success)
+<h2>Application Preview</h2>
 
+<p align="center">
+  <img src="./Screenshot_20261204_094601_Chrome.jpg"
+       alt="Pokémon Animation GLB Pose Exporter"
+       width="450">
+</p>
+
+<p align="center">
+  <i>Previewing the Roar animation and extracting a static pose from an animated GLB model.</i>
+</p>
+
+<p align="center">
+  <a href="https://leonsc24.github.io/Pokemon-animation-glb-pose-exporter/">
+    <b>Launch Web Application</b>
+  </a>
+</p>
 ## Overview
 
 Pokémon Animation GLB Pose Exporter is a lightweight, browser-based application designed to bridge the gap between animated video game assets and static 3D modeling and sculpting workflows.
